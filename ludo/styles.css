@@ -1,0 +1,90 @@
+* {
+  font-family: Montserrat, 'sans-serif';
+
+  margin: 0;
+  padding: 0;
+
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+body {
+  height: 100vh;
+  background-color: lightblue;
+
+  padding: 0.5rem;
+}
+
+.ludo {
+  background-color: lightcoral;
+
+  display: grid;
+  grid-template-columns: repeat(15, 1fr);
+  grid-template-rows: repeat(15, 1fr);
+  gap: 0.5rem;
+
+  padding: 0.5rem;
+}
+
+.path {
+  background-color: lightpink;
+
+  padding: 0.5rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid black;
+}
+
+.player1 {
+  background-color: lightcyan;
+
+  grid-column: 1 / 7;
+  grid-row: 1 / 7;
+
+  border: 1px solid black;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.player2 {
+  background-color: lightgoldenrodyellow;
+
+  border: 1px solid black;
+
+  grid-column: 10 / 16;
+  grid-row: 1 / 7;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.player3 {
+  background-color: lightgray;
+
+  border: 1px solid black;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  grid-row: 10 / 16;
+  grid-column: 1 / 7;
+}
+
+.player4 {
+  background-color: lightgreen;
+
+  border: 1px solid black;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  grid-row: 
+}

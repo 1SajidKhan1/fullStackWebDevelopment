@@ -1,0 +1,2 @@
+It should allow multiplayer.
+You should be able to add anyone online in your game while have multiple players in a single device.
